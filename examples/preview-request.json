@@ -1,0 +1,13 @@
+{
+  "tenantId": "tenant-atlas",
+  "themeId": "linen-grid",
+  "pageTitle": "Spring Collection",
+  "sections": [
+    {
+      "type": "hero",
+      "heading": "Spring Collection",
+      "body": "Fresh inventory for the season.",
+      "items": ["Ceramics", "Table linens", "Hand-dyed throws"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+sequenceDiagram
+    Client->>StoreTemplateEngine: POST /build
+    StoreTemplateEngine->>ThemeCatalog: Load theme by id
+    ThemeCatalog-->>StoreTemplateEngine: Theme definition
+    StoreTemplateEngine->>Renderer: Render sections with theme
+    Renderer-->>StoreTemplateEngine: HTML + metadata
+    StoreTemplateEngine-->>Client: Artifact payload

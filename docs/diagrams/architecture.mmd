@@ -1,0 +1,7 @@
+graph TD
+    Client --> StoreTemplateEngine
+    StoreTemplateEngine --> ThemeCatalog
+    ThemeCatalog --> ThemeConfig["themes.json"]
+    StoreTemplateEngine --> Renderer
+    Renderer --> PreviewResponse
+    Renderer --> BuildArtifact

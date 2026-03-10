@@ -1,0 +1,8 @@
+flowchart LR
+    Input["Tenant page payload"] --> Validate
+    Validate --> ThemeLookup
+    ThemeLookup --> Render
+    Render --> Html["Themed HTML"]
+    Render --> Metadata["Checksum + section count"]
+    Html --> Response
+    Metadata --> Response

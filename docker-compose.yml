@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+    env_file:
+      - .env.example
+    ports:
+      - "8076:8076"
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://127.0.0.1:8076/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 12

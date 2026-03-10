@@ -1,0 +1,18 @@
+[
+  {
+    "id": "linen-grid",
+    "name": "Linen Grid",
+    "fontFamily": "'Georgia', serif",
+    "accentColor": "#bc5f28",
+    "backgroundColor": "#f5efe5",
+    "containerClass": "linen-grid"
+  },
+  {
+    "id": "neon-bazaar",
+    "name": "Neon Bazaar",
+    "fontFamily": "'Trebuchet MS', sans-serif",
+    "accentColor": "#0ea5e9",
+    "backgroundColor": "#e0f2fe",
+    "containerClass": "neon-bazaar"
+  }
+]
